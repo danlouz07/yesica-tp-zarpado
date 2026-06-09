@@ -1,0 +1,68 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "email": "cliente@test.com",
+      "password": "user123",
+      "rol": "cliente"
+    },
+    {
+      "id": 2,
+      "email": "vendedor@test.com",
+      "password": "admin123",
+      "rol": "vendedor"
+    }
+  ],
+  "paquetes": [
+    {
+      "id": 1,
+      "nombre": "Paquete Bariloche",
+      "descripcion": "Vuelo directo ida y vuelta + 5 noches de hotel 3 estrellas céntrico + Excursión clásica al Circuito Chico y Cerro Catedral.",
+      "precio": 185000,
+      "destino": "Bariloche",
+      "imagen_url": "https://images.unsplash.com/photo-1590050752117-238cb061295a?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 2,
+      "nombre": "Paquete Mendoza",
+      "descripcion": "Bus semicama ida y vuelta + 4 noches en posada boutique + Degustación de vinos y almuerzo en bodega premium en Luján de Cuyo.",
+      "precio": 125000,
+      "destino": "Mendoza",
+      "imagen_url": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "nombre": "Paquete Cataratas del Iguazú",
+      "descripcion": "Vuelo ida y vuelta + Traslados incluidos + 4 noches de hotel con desayuno y pileta + Entrada guiada a las pasarelas del Parque Nacional.",
+      "precio": 142000,
+      "destino": "Iguazu",
+      "imagen_url": "https://images.unsplash.com/photo-1588612140411-fa52e46b9a97?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 4,
+      "nombre": "Paquete Mar del Plata",
+      "descripcion": "Bus de larga distancia ida y vuelta + 6 noches de hotel a 2 cuadras de la playa + Desayuno continental incluido.",
+      "precio": 89000,
+      "destino": "Mar del Plata",
+      "imagen_url": "https://images.unsplash.com/photo-1619542402915-dcaf30e4e2a1?q=80&w=600&auto=format&fit=crop"
+    }
+  ],
+  "ventas": [
+    {
+      "id": 1,
+      "usuario_id": 1,
+      "fecha": "2026-06-09T18:23:08.652Z",
+      "total": 125000,
+      "estado": "entregado"
+    }
+  ],
+  "detalle_ventas": [
+    {
+      "id": 1,
+      "venta_id": 1,
+      "paquete_id": 2,
+      "cantidad": 1,
+      "precio_unitario": 125000
+    }
+  ]
+}

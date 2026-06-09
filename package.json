@@ -1,0 +1,15 @@
+{
+  "name": "travel-packages-root",
+  "version": "1.0.0",
+  "description": "Proyecto Olimpiadas de Programacion - Venta de Paquetes Turisticos",
+  "scripts": {
+    "install-all": "npm install --strict-ssl=false && npm install --prefix backend --strict-ssl=false && npm install --prefix frontend --strict-ssl=false",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
