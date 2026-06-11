@@ -274,7 +274,7 @@ function App() {
           className="text-xl font-bold cursor-pointer"
           onClick={() => user?.rol === 'vendedor' ? setView('admin') : setView('cliente')}
         >
-          Viajes<span className="text-orange-400">Despegar</span>
+          Viajes<span className="text-orange-400">Argentina</span>
         </a>
 
         {/* Info del usuario y botón de cerrar sesión (solo si hay sesión activa) */}

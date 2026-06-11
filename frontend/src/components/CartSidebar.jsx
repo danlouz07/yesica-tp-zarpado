@@ -19,9 +19,9 @@ function CartSidebar({
   }
 
   return (
-    // Fondo oscuro semitransparente que cubre toda la pantalla
+    // Fondo oscuro semitransparente que cubre toda la pantalla (bg-black/50 = 50% transparencia en Tailwind v4)
     <div
-      className="fixed inset-0 bg-black bg-opacity-50 z-40"
+      className="fixed inset-0 bg-black/50 z-40"
       onClick={() => {
         // Solo se puede cerrar haciendo clic en el fondo si no estamos procesando
         if (checkoutStatus === 'idle') {

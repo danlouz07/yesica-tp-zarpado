@@ -35,14 +35,14 @@ function ClienteDashboard({
         <h2 className="text-2xl font-bold mb-1">Buscá tus paquetes turísticos</h2>
         <p className="text-indigo-200 text-sm mb-5">Los mejores destinos a un solo clic de distancia</p>
 
-        {/* Caja de búsqueda */}
+        {/* Caja de búsqueda con fondo blanco y borde para que se lea bien */}
         <div className="max-w-xl mx-auto">
           <input
             type="text"
             placeholder="Ingresá un destino (ej. Bariloche, Mendoza, Iguazú...)"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full px-4 py-2 rounded-lg text-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400"
+            className="w-full px-4 py-2 rounded-lg text-gray-800 bg-white border-2 border-indigo-300 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400 placeholder-gray-400"
           />
         </div>
       </header>
