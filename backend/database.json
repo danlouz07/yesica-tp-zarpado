@@ -54,6 +54,13 @@
       "fecha": "2026-06-09T18:23:08.652Z",
       "total": 125000,
       "estado": "entregado"
+    },
+    {
+      "id": 2,
+      "usuario_id": 1,
+      "fecha": "2026-06-11T03:41:09.590Z",
+      "total": 89000,
+      "estado": "entregado"
     }
   ],
   "detalle_ventas": [
@@ -63,6 +70,13 @@
       "paquete_id": 2,
       "cantidad": 1,
       "precio_unitario": 125000
+    },
+    {
+      "id": 2,
+      "venta_id": 2,
+      "paquete_id": 4,
+      "cantidad": 1,
+      "precio_unitario": 89000
     }
   ]
 }
