@@ -20,7 +20,7 @@
       "descripcion": "Vuelo directo ida y vuelta + 5 noches de hotel 3 estrellas céntrico + Excursión clásica al Circuito Chico y Cerro Catedral.",
       "precio": 185000,
       "destino": "Bariloche",
-      "imagen_url": "https://images.unsplash.com/photo-1590050752117-238cb061295a?q=80&w=600&auto=format&fit=crop"
+      "imagen_url": "https://static.wixstatic.com/media/042c65_056b0df7962541dca606e721ab886b7c~mv2.jpg/v1/fill/w_670,h_502,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/042c65_056b0df7962541dca606e721ab886b7c~mv2.jpg"
     },
     {
       "id": 2,
@@ -28,7 +28,7 @@
       "descripcion": "Bus semicama ida y vuelta + 4 noches en posada boutique + Degustación de vinos y almuerzo en bodega premium en Luján de Cuyo.",
       "precio": 125000,
       "destino": "Mendoza",
-      "imagen_url": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=600&auto=format&fit=crop"
+      "imagen_url": "https://mendoza-camara.org/wp-content/uploads/2020/12/City-Tour-en-Mendoza-capital-1.jpg"
     },
     {
       "id": 3,
@@ -36,7 +36,7 @@
       "descripcion": "Vuelo ida y vuelta + Traslados incluidos + 4 noches de hotel con desayuno y pileta + Entrada guiada a las pasarelas del Parque Nacional.",
       "precio": 142000,
       "destino": "Iguazu",
-      "imagen_url": "https://images.unsplash.com/photo-1588612140411-fa52e46b9a97?q=80&w=600&auto=format&fit=crop"
+      "imagen_url": "https://www.amerian.com/wp-content/uploads/2021/11/vista-panoramica-cataratas-pirayu-hotel-resort-puerto-iguazu-misiones-argentina.jpeg"
     },
     {
       "id": 4,
@@ -44,7 +44,15 @@
       "descripcion": "Bus de larga distancia ida y vuelta + 6 noches de hotel a 2 cuadras de la playa + Desayuno continental incluido.",
       "precio": 89000,
       "destino": "Mar del Plata",
-      "imagen_url": "https://images.unsplash.com/photo-1619542402915-dcaf30e4e2a1?q=80&w=600&auto=format&fit=crop"
+      "imagen_url": "https://www.mardelplata.gob.ar/sites/default/files/texto_slide/xMDP2.jpg.pagespeed.ic.oKataM9oHk.jpg"
+    },
+    {
+      "id": 5,
+      "nombre": "Paquete Mendoza",
+      "descripcion": "Vuelo ida y vuelta + 3 noches + hotel 4 estrellas en el centro de la ciudad + visita guiada",
+      "precio": 155000,
+      "destino": "Mendoza",
+      "imagen_url": "https://assets-us-01.kc-usercontent.com/b2956330-c34f-0064-2c6f-27bd5c0147fc/2bd89f41-6757-4221-b901-a44d09cf3d12/Monta%C3%B1as_Mendoza.jpg"
     }
   ],
   "ventas": [
@@ -61,6 +69,13 @@
       "fecha": "2026-06-11T03:41:09.590Z",
       "total": 89000,
       "estado": "entregado"
+    },
+    {
+      "id": 3,
+      "usuario_id": 1,
+      "fecha": "2026-06-11T12:54:37.096Z",
+      "total": 142000,
+      "estado": "anulado"
     }
   ],
   "detalle_ventas": [
@@ -77,6 +92,13 @@
       "paquete_id": 4,
       "cantidad": 1,
       "precio_unitario": 89000
+    },
+    {
+      "id": 3,
+      "venta_id": 3,
+      "paquete_id": 3,
+      "cantidad": 1,
+      "precio_unitario": 142000
     }
   ]
 }
