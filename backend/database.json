@@ -45,6 +45,22 @@
       "precio": 89000,
       "destino": "Mar del Plata",
       "imagen_url": "https://images.unsplash.com/photo-1619542402915-dcaf30e4e2a1?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 5,
+      "nombre": "Paquete jujuy",
+      "descripcion": "vuelo ida y vuelta, hotel 4 estrellas todo pago",
+      "precio": 1650000,
+      "destino": "jujuy",
+      "imagen_url": "https://t3.ftcdn.net/jpg/14/61/91/56/360_F_1461915614_RqqgJx9FzShWKTYecgfZ3yL7r5qgcbdC.jpg"
+    },
+    {
+      "id": 6,
+      "nombre": "Paquete San Juan",
+      "descripcion": "Vuelo ida y vuelta, 2 noches. Excursion al parque san juan guiada y Zoologico",
+      "precio": 135000,
+      "destino": "San Juan",
+      "imagen_url": "https://res.cloudinary.com/worldpackers/image/upload/c_fill,f_auto,q_auto,w_1024/v1/guides/article_cover/anp62kqfcl3ctuwy2b2s?_a=BACAGSGT"
     }
   ],
   "ventas": [
@@ -53,6 +69,20 @@
       "usuario_id": 1,
       "fecha": "2026-06-09T18:23:08.652Z",
       "total": 125000,
+      "estado": "entregado"
+    },
+    {
+      "id": 2,
+      "usuario_id": 1,
+      "fecha": "2026-06-10T03:22:51.502Z",
+      "total": 142000,
+      "estado": "entregado"
+    },
+    {
+      "id": 3,
+      "usuario_id": 1,
+      "fecha": "2026-06-11T02:30:44.083Z",
+      "total": 1650000,
       "estado": "entregado"
     }
   ],
@@ -63,6 +93,20 @@
       "paquete_id": 2,
       "cantidad": 1,
       "precio_unitario": 125000
+    },
+    {
+      "id": 2,
+      "venta_id": 2,
+      "paquete_id": 3,
+      "cantidad": 1,
+      "precio_unitario": 142000
+    },
+    {
+      "id": 3,
+      "venta_id": 3,
+      "paquete_id": 5,
+      "cantidad": 1,
+      "precio_unitario": 1650000
     }
   ]
 }
